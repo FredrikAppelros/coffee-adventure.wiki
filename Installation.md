@@ -34,6 +34,8 @@ More to come
   git submodule foreach 'npm install && bower install'
   ```
 
+8. Done! You should now be all set to start the tutorial.
+
 ## OSX
 
 More to come
