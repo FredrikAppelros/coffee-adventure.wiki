@@ -1,3 +1,0 @@
-### Contents
-
-* [Installation instructions]()
