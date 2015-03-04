@@ -62,6 +62,8 @@ The following instructions assumes that you are running Ubuntu 14.04. Some of th
 
 ## Windows
 
+The following instructions assumes that you are running Windows 8.
+
 1. First off, we need to grab a local copy of this repository by cloning it. This is done via the program [Git](http://en.wikipedia.org/wiki/Git_(software)), a revision control system, from which GitHub gets its name. If this is your first time using Git, you might want to try out [GitHub for Windows](https://windows.github.com/). Once that is installed, all you need to do is to click the "Clone in Desktop" button on the main repository page to clone it. Or you can just click [here](github-windows://openRepo/https://github.com/FredrikAppelros/coffee-adventure).
 
 2. Now, you will also need to install [Node.js](http://nodejs.org/), which is the runtime that our programs will be using.
