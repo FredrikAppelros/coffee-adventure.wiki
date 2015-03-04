@@ -18,6 +18,11 @@ The following instructions assumes that you are running Ubuntu 14.04. Some of th
   tar xf <path-to-downloaded-file>
   ```
 
+  In order to build the binaries, we need the `build-essential` package.
+
+  ```bash
+  apt-get install build-essential
+  ```
   Once the extraction is complete, run the following commands.
 
   ```bash
@@ -114,19 +119,19 @@ The following instructions assumes that you are running Ubuntu 14.04. Some of th
   npm install -g coffee-script bower gulp
   ```
 
-12. Next up we need to initialize the submodules of the repository.
+11. Next up we need to initialize the submodules of the repository.
 
   ```posh
   git submodule update --init
   ```
 
-13. And lastly, we need to install the individual dependencies for each of the submodules.
+12. And lastly, we need to install the individual dependencies for each of the submodules.
 
   ```posh
   git submodule foreach 'npm install && bower install'
   ```
 
-14. Done! You should now be all set to start the tutorial.
+13. Done! You should now be all set to start the tutorial.
 
 ## OSX
 
