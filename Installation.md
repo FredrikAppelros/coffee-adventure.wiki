@@ -12,7 +12,7 @@ The following instructions assumes that you are running Ubuntu 14.04. Some of th
   apt-get install git
   ```
 
-3. While we're at it, we will also need to install [Node.js](http://nodejs.org/), which is the runtime that our programs will be using. Download the latest version and then extract the `node-v<version>.tar.gz` file.
+3. While we're at it, we will also need to install [Node.js](http://nodejs.org/), which is the runtime that our programs will be using. Download the latest version and then extract the `.tar.gz` file.
 
   ```bash
   tar xf <path-to-downloaded-file>
