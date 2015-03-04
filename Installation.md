@@ -2,14 +2,14 @@
 
 ## Linux
 
-The following instructions assumes that you are running Ubuntu 14.04. Some of the commands will need superuser privileges; this can be given by prefixing the command with `sudo`.
+The following instructions assumes that you are running Ubuntu 14.04.
 
 1. First off, we need access to a [*shell*](http://en.wikipedia.org/wiki/Shell_(computing)), in order to give commands to the operating system. We can start a terminal by pressing <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>, which in turn will launch a shell for us.
 
 2. Now, our goal is to grab a local copy of this repository. This is done via the application [Git](http://en.wikipedia.org/wiki/Git_(software)), a revision control system, from which GitHub gets its name. The first step is to install Git.
 
   ```bash
-  apt-get install git
+  sudo apt-get install git
   ```
 
 3. While we're at it, we will also need to install [Node.js](http://nodejs.org/), which is the runtime that our programs will be using. Download the latest version and then extract the `.tar.gz` file.
@@ -21,7 +21,7 @@ The following instructions assumes that you are running Ubuntu 14.04. Some of th
   In order to build the binaries, we need the `build-essential` package.
 
   ```bash
-  apt-get install build-essential
+  sudo apt-get install build-essential
   ```
   Once the extraction is complete, run the following commands.
 
@@ -29,13 +29,13 @@ The following instructions assumes that you are running Ubuntu 14.04. Some of th
   cd <node-directory>
   ./configure
   make
-  make install
+  sudo make install
   ```
 
 4. Now, we need to install some other dependencies that we're going to need.
 
   ```bash
-  npm install -g coffee-script bower gulp
+  sudo npm install -g coffee-script bower gulp
   ```
 
 5. Now we're ready to clone the repository.
