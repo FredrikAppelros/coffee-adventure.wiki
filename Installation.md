@@ -9,8 +9,10 @@ The following instructions assumes that you are running Ubuntu 14.04.
 2. Now, our goal is to grab a local copy of this repository. This is done via the application [Git](http://en.wikipedia.org/wiki/Git_(software)), a revision control system, from which GitHub gets its name. The first step is to install Git.
 
   ```bash
-  sudo apt-get install git
+  sudo apt-get install git build-essential
   ```
+
+  We also installed the `build-essential` package, which we need in order to build binaries in the next step.
 
 3. While we're at it, we will also need to install [Node.js](http://nodejs.org/), which is the runtime that our programs will be using. Download the latest version and then extract the `.tar.gz` file.
 
@@ -18,11 +20,6 @@ The following instructions assumes that you are running Ubuntu 14.04.
   tar xf <path-to-downloaded-file>
   ```
 
-  In order to build the binaries, we need the `build-essential` package.
-
-  ```bash
-  sudo apt-get install build-essential
-  ```
   Once the extraction is complete, run the following commands.
 
   ```bash
