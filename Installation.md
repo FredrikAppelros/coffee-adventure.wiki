@@ -132,38 +132,48 @@ The following instructions assumes that you are running Windows 8.
 
 13. Done! You should now be all set to start the tutorial.
 
-## OSX
-1 Open spotlight search <kbd>⌘</kbd> + <kbd>space</kbd>
-2 Enter "terminal" and press <kbd>return</kbd>
-3 Install homebrew, package manager for OS X
-```posh
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-4 Select install to install OS X command line utils
-5 Accept the licence agreement
-6 Press <kbd>return</kbd> in the terminal window once the install in finished
-7 Enter your password when prompted
-8 Wait for the install to finish
-9 Install node and npm:
-```posh
-brew install node
-```
-10 Install needed node packages
-```posh
-npm install -g coffee-script bower gulp
-```
-11 Clone the repo
-```posh
-git clone https://github.com/FredrikAppelros/coffee-adventure
-```
-12 Next up we need to initialize the submodules of the repository.
-```posh
-cd coffee-adventure
-git submodule update --init
-```
-13 And lastly, we need to install the individual dependencies for each of the submodules.
-```posh
-git submodule foreach 'npm install && bower install'
-```
-14 Answer either <kbd>yes</kbd> or <kbd>no</kbd> to bower's question
-15 Done and done
+## OS X
+
+The following instructions assumes that you are running OS X El Capitan.
+
+1. First off, we need access to a [*shell*](http://en.wikipedia.org/wiki/Shell_(computing)), in order to give commands to the operating system. We can find the terminal program by pressing <kbd>⌘</kbd> + <kbd>Space</kbd> to initiate a Spotlight search, then entering `terminal` and press <kbd>Return</kbd>. The terminal will then in turn launch a shell for us.
+
+2. Now, in order to install the things we need we must first install [Homebrew](http://brew.sh/), which is a [*package manager*](https://en.wikipedia.org/wiki/Package_manager) for OS X.
+
+  ```bash
+  ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+  ```
+
+3. The next step is to install [Node.js](http://nodejs.org/), which is the runtime that our programs will be using:
+
+  ```bash
+  brew install node
+  ```
+
+4. Now, we need to install some other dependencies that we're going to need.
+
+  ```bash
+  sudo npm install -g coffee-script bower gulp
+  ```
+
+5. Now, our goal is to grab a local copy of this repository. This is done via the application [Git](http://en.wikipedia.org/wiki/Git_(software)), a revision control system, from which GitHub gets its name.
+
+  ```bash
+  cd ~
+  git clone https://github.com/FredrikAppelros/coffee-adventure
+  ```
+
+6. Next up we need to initialize the submodules of the repository.
+
+  ```bash
+  cd coffee-adventure
+  git submodule update --init
+  ```
+
+7. And lastly, we need to install the individual dependencies for each of the submodules.
+
+  ```bash
+  git submodule foreach 'npm install && bower install'
+  ```
+
+8. Done! You should now be all set to start the tutorial.
