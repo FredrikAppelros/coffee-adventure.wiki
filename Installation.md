@@ -133,5 +133,37 @@ The following instructions assumes that you are running Windows 8.
 13. Done! You should now be all set to start the tutorial.
 
 ## OSX
-
-More to come
+1 Open spotlight search <kbd>⌘</kbd> + <kbd>space</kbd>
+2 Enter "terminal" and press <kbd>return</kbd>
+3 Install homebrew, package manager for OS X
+```posh
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+4 Select install to install OS X command line utils
+5 Accept the licence agreement
+6 Press <kbd>return</kbd> in the terminal window once the install in finished
+7 Enter your password when prompted
+8 Wait for the install to finish
+9 Install node and npm:
+```posh
+brew install node
+```
+10 Install needed node packages
+```posh
+npm install -g coffee-script bower gulp
+```
+11 Clone the repo
+```posh
+git clone https://github.com/FredrikAppelros/coffee-adventure
+```
+12 Next up we need to initialize the submodules of the repository.
+```posh
+cd coffee-adventure
+git submodule update --init
+```
+13 And lastly, we need to install the individual dependencies for each of the submodules.
+```posh
+git submodule foreach 'npm install && bower install'
+```
+14 Answer either <kbd>yes</kbd> or <kbd>no</kbd> to bower's question
+15 Done and done
